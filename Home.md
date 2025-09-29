@@ -1,4 +1,4 @@
-**This repository is now archived: The sponsor of this plugin, Middlebury College, is no longer using Moodle. Development is continuing on other forks of the project. See https://moodle.org/plugins/mod_adaptivequiz for more information and latest releases.**
+**This wiki is originally cloned from https://github.com/middlebury/moodle-mod_adaptivequiz/wiki. It's still in the process of updating, so it may contain some inaccuracies. **
 
 ***
 
