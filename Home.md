@@ -1,4 +1,4 @@
-**This wiki is originally cloned from https://github.com/middlebury/moodle-mod_adaptivequiz/wiki. It's still in the process of updating, so it may contain some inaccuracies. **
+**This wiki is originally cloned from https://github.com/middlebury/moodle-mod_adaptivequiz/wiki. It's still in the process of updating, so it may contain some inaccuracies.**
 
 ***
 
